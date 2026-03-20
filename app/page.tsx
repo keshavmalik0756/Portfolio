@@ -1,10 +1,10 @@
-import Hero from "@/components/Hero";
-import About from "@/components/About";
-import Projects from "@/components/Projects";
+import Hero from "@/components/hero/Hero";
+import About from "@/components/about/About";
+import Projects from "@/components/projects/Projects";
 import Skills from "@/components/Skills";
-import Experience from "@/components/Experience";
+import Hackathons from "@/components/Hackathons";
 import Contact from "@/components/Contact";
-import Navbar from "@/components/Navbar";
+import Navbar from "@/components/navbar/Navbar";
 import Footer from "@/components/Footer";
 
 export default function Home() {
@@ -15,7 +15,7 @@ export default function Home() {
       <About />
       <Projects />
       <Skills />
-      <Experience />
+      <Hackathons />
       <Contact />
       <Footer />
     </main>
